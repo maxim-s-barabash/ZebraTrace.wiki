@@ -1,5 +1,3 @@
-I will try to tell in more detail from the very beginning
-
 0. we execute the terminal
 
 1. Installing dependencies.
