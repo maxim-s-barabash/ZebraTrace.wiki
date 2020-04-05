@@ -2,7 +2,7 @@
 
 1. Installing dependencies.
 ```bash
-sudo apt-get install git python-qt5
+sudo apt-get install git python-qt5 python-pyqt5.qtsvg
 ```
 2. Create a directory/folder for the project
 ```bash
