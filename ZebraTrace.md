@@ -9,8 +9,8 @@
 # Установка и зависимости
 
 Для работы программы необходимы:
-* 	[Python](http://www.python.org/download/)
-* 	[PyQt4](http://www.riverbankcomputing.co.uk/software/pyqt/download), соответствующий версии Python'a
+* 	[Python](http://www.python.org/downloads/)
+* 	[PyQt5](http://www.riverbankcomputing.co.uk/software/pyqt/download5), соответствующий версии Python'a
 
 Для установки программы скачайте [архив текущей версии **ZebraTrace**](https://github.com/maxim-s-barabash/ZebraTrace/archive/master.zip), разархивируйте и сохраните содержимое архива в удобном для Вас месте.
 
