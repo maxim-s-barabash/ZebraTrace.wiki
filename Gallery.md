@@ -1,22 +1,22 @@
 <center>
 
 ***
-![Editing in Inkscape](/images/Inkscape.png)
+[[images/Inkscape.png]]
 ***
 
-![Spiral Grandpa](/images/grandpa.png)
+[[images/grandpa.png]]
 
 ***
-![Quadric Kitty](/images/kitty.png)
+[[images/kitty.png]]
 
 ***
-![Mazda Takeri](/images/mazda.png)
+[[/images/mazda.png]]
 
 ***
-![Lollypop](/images/lollypop.png)
+[[images/lollypop.png]]
 
 ***
-![Invisible Doggy](/images/doggy.png)
+[[images/doggy.png]]
 
 ***
 </center>
