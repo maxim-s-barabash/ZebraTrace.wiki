@@ -1,22 +1,22 @@
 <center>
 
 ***
-![Editing in Inkscape](https://raw.github.com/user8/furry-wight/master/ZebraTrace/Gallery/Inkscape.png)
+![Editing in Inkscape](/images/Inkscape.png)
 ***
 
-![Spiral Grandpa](https://raw.github.com/user8/furry-wight/master/ZebraTrace/Gallery/grandpa.png)
+![Spiral Grandpa](/images/grandpa.png)
 
 ***
-![Quadric Kitty](https://raw.github.com/user8/furry-wight/master/ZebraTrace/Gallery/kitty.png)
+![Quadric Kitty](/images/kitty.png)
 
 ***
-![Mazda Takeri](https://raw.github.com/user8/furry-wight/master/ZebraTrace/Gallery/mazda.png)
+![Mazda Takeri](/images/mazda.png)
 
 ***
-![Lollypop](https://raw.github.com/user8/furry-wight/master/ZebraTrace/Gallery/lollypop.png)
+![Lollypop](/images/lollypop.png)
 
 ***
-![Invisible Doggy](https://raw.github.com/user8/furry-wight/master/ZebraTrace/Gallery/doggy.png)
+![Invisible Doggy](/images/doggy.png)
 
 ***
 </center>
