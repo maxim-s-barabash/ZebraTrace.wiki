@@ -14,7 +14,7 @@ cd ./Project
 ```
 4. Download source code 
 ```bash
-git clone git@github.com:maxim-s-barabash/ZebraTrace.git
+git clone https://github.com/maxim-s-barabash/ZebraTrace.git
 ```
 5. Go to the directory ZebraTrace
 ```bash
